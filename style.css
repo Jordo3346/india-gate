@@ -2062,3 +2062,84 @@ html {
         padding-top: 22px;
     }
 }
+
+/* New menu item banner */
+
+.new-item-banner {
+    display: table;
+    background: #a71919;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    padding: 7px 20px;
+    border-radius: 5px;
+    margin: 35px 0 12px 0;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Indo-Chinese Fusion section heading */
+
+.fusion-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    width: 100%;
+    margin: 0 0 30px 0;
+
+    color: #b38a32;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.fusion-section-heading::before,
+.fusion-section-heading::after {
+    content: "";
+    height: 2px;
+    flex: 1;
+    background: #b38a32;
+}
+
+.fusion-section-heading span {
+    flex-shrink: 0;
+}
+
+/* Smaller screens */
+
+@media (max-width: 600px) {
+    .fusion-section-heading {
+        font-size: 21px;
+        gap: 10px;
+    }
+}
+
+/* Hakka Noodles photo label */
+
+.fusion-feature-image {
+    position: relative;
+}
+
+.fusion-image-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+
+    background: rgba(65, 10, 10, 0.92);
+    color: #f4d27a;
+
+    padding: 12px 22px;
+    border: 1px solid #b38a32;
+    border-radius: 6px;
+
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
