@@ -2143,3 +2143,300 @@ html {
 
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
+
+/* ========================================
+   COOKIE CONSENT BANNER
+======================================== */
+
+.cookie-consent-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+
+    background: #3a0008;
+    color: #ffffff;
+
+    padding: 20px 30px;
+    box-sizing: border-box;
+
+    border-top: 3px solid #b38a32;
+
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Keep banner hidden until needed */
+.cookie-consent-banner[hidden] {
+    display: none;
+}
+
+.cookie-consent-content {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cookie-consent-content p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #ffffff;
+}
+
+.cookie-consent-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.cookie-consent-actions button {
+    padding: 11px 24px;
+
+    border: 1px solid #b38a32;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#rejectAnalytics {
+    background: transparent;
+    color: #ffffff;
+}
+
+#rejectAnalytics:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+#acceptAnalytics {
+    background: #b38a32;
+    color: #ffffff;
+}
+
+#acceptAnalytics:hover {
+    background: #967126;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+
+    .cookie-consent-banner {
+        padding: 20px;
+    }
+
+    .cookie-consent-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .cookie-consent-actions {
+        width: 100%;
+    }
+
+    .cookie-consent-actions button {
+        flex: 1;
+    }
+}
+
+/* Cookie settings footer link */
+
+.cookie-settings-footer {
+    margin-top: 12px;
+    text-align: center;
+}
+
+#openCookieSettings {
+    background: transparent;
+    border: none;
+    color: #b38a32;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+#openCookieSettings:hover {
+    color: #d4ac55;
+}
+
+#openCookieSettings:focus-visible {
+    outline: 2px solid #b38a32;
+    outline-offset: 4px;
+}
+
+
+/* ===========================
+   TEMPORARY INSTAGRAM GIVEAWAY
+=========================== */
+
+.giveaway-section {
+    background: linear-gradient(
+        135deg,
+        #3b0000,
+        #650d15
+    );
+
+    color: #ffffff;
+    text-align: center;
+    padding: 85px 25px;
+}
+
+.giveaway-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.giveaway-eyebrow {
+    color: #e4bd65;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.giveaway-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 600;
+    line-height: 1.1;
+    color: #f2d28c;
+    margin: 0 0 15px;
+}
+
+.giveaway-prize {
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+.giveaway-divider {
+    width: 100px;
+    height: 2px;
+    background: #b68b2c;
+    margin: 0 auto 30px;
+}
+
+.giveaway-intro {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    color: #f5e9e4;
+}
+
+.giveaway-section h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    color: #f2d28c;
+    margin-bottom: 20px;
+}
+
+.giveaway-steps {
+    display: inline-block;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    padding-left: 30px;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.giveaway-steps li {
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+.giveaway-steps li::marker {
+    color: #e4bd65;
+    font-weight: 700;
+}
+
+.giveaway-bonus {
+    color: #f2d28c;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.giveaway-date {
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+.giveaway-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: #d9ad50;
+    color: #3b0000;
+
+    padding: 16px 35px;
+    border-radius: 6px;
+
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.giveaway-button:hover {
+    background: #f2d28c;
+    transform: translateY(-3px);
+}
+
+.giveaway-disclaimer {
+    max-width: 650px;
+    margin: 35px auto 0;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #d6b8b8;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    .giveaway-section {
+        padding: 65px 20px;
+    }
+
+    .giveaway-prize {
+        font-size: 21px;
+    }
+
+    .giveaway-intro {
+        font-size: 17px;
+    }
+
+    .giveaway-steps {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .giveaway-bonus {
+        font-size: 18px;
+    }
+
+    .giveaway-button {
+        padding: 15px 25px;
+        font-size: 16px;
+    }
+}
+
